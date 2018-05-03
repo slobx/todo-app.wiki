@@ -24,27 +24,113 @@ A microprocessor analyzes the position of the keys pressed and sends this inform
 
 
 - Sta je to `virtuelna memorija`?
+
+Because your computer has a finite amount of RAM, it is possible to run out of memory when too many programs are running at one time. This is where virtual memory comes in. Virtual memory increases the available memory your computer has by enlarging the "address space," or places in memory where data can be stored. It does this by using hard disk space for additional memory allocation. However, since the hard drive is much slower than the RAM, data stored in virtual memory must be mapped back to real memory in order to be used.
+
+The process of mapping data back and forth between the hard drive and the RAM takes longer than accessing it directly from the memory. This means that the more virtual memory is used, the more it will slow your computer down. While virtual memory enables your computer to run more programs than it could otherwise, it is best to have as much physical memory as possible. This allows your computer to run most programs directly from the RAM, avoiding the need to use virtual memory.
+
+![virtual memory](http://www.teach-ict.com/2016/images/diagrams/memory_virtualmemory.png)
+
 - Opisati razliku izmedju **process**-a i **thread**-a.
+
+A process is an instance of a program that is being executed. It contains the program code and its current activity. A program is a collection of instructions; a process is the actual execution of those instructions. A thread is a component of a process.The threads are made of and exist within a process; every process has at least one. Multiple threads can also exist in a process and share resources such as memory, which helps in efficient communication between threads,  while each process has its own memory space.
+
+![process vs thread](http://www.differencebetween.info/sites/default/files/images/4/thread.jpg)
+
 - Koja je razlika izmedju **multiprocessing**-a i **multithreading**-a?
 - Sta je to **spooling**?
 - Opisati razliku izmedju **TCP/IP** i **UDP** protokola.
+
+Both TCP and UDP are protocols used for sending bits of data — known as packets — over the Internet. They both build on top of the Internet protocol.
+Tcp stands for Transmission Control Protocol. It is a connection oriented and reliable protocol. Packets sent with TCP are tracked so no data is lost or corrupted in transit.TCP guarantees the recipient will receive the packets in order by numbering them. The recipient sends messages back to the sender saying it received the messages. If the sender does not get a correct response, it will resend the packets to ensure the recipient received them. Packets are also checked for errors. 
+UDP stands for User Datagram Protocol. The UDP protocol works similarly to TCP, but it throws all the error-checking stuff out. When using UDP, packets are just sent to the recipient. The sender will not wait to make sure the recipient received the packet — it will just continue sending the next packets. If some UDP packets is missing recipient can not ask for those packets again.There is no guarantee of getting all the packets and there is no way to ask for a packet again if some is missing, but losing all this overhead means the computers can communicate more quickly.UDP is used when speed is desirable and error correction is not necessary.
+
+![tcp vs udp](https://microchip.wdfiles.com/local--files/tcpip:tcp-vs-udp/TCP_vs_UDP.JPG)
+
+
 - Koja je razlika izmedju **IP4** i **IP6** protokola?
+
+IPv4 stands for Internet Protocol version 4. IPv6 is the sixth revision to the Internet Protocol and the successor to IPv4. It functions similarly to IPv4 in that it provides the unique, numerical IP addresses necessary for Internet-enabled devices to communicate. However, it does sport one major difference: it utilizes 128-bit addresses.
+IPv4 uses 32 bits for its Internet addresses. That means it can support 2^32 IP addresses in total — around 4.29 billion. That may seem like a lot, but all 4.29 billion IP addresses have now been assigned to various institutions, leading to the crisis we face today. IPv6 utilizes 128-bit Internet addresses. Therefore, it can support 2^128 Internet addresse.So there are more than enough IPv6 addresses to keep the Internet operational for a very, very long time.
+
+![ip4 vs ip6](https://gyires.inf.unideb.hu/GyBITT/08/images/ipv4ipv6.jpg)
+
+
 - Sta je to **DNS**?
 - Sta se desava kada se u _Web browser_-u u _address bar_ unese https://www.google.rs/search?q=example i pritisne `ENTER`?
 - Sta je to **ephemeral port**?
 - Sta je to **HTTPS**?
+
+Hyper Text Transfer Protocol Secure (HTTPS) is the secure version of HTTP, the protocol over which data is sent between your browser and the website that you are connected to. The 'S' at the end of HTTPS stands for 'Secure'. It means all communications between your browser and the website are encrypted. HTTPS is often used to protect highly confidential online transactions like online banking and online shopping order forms.
+
+![](https://www.instantssl.com/images/http-vs-https.png)
+
+When a browser attempts to access a website that is secured by SSL, the browser and the web server establish an SSL connection using a process called an “SSL Handshake” (see diagram below). Note that the SSL Handshake is invisible to the user and happens instantaneously.
+Essentially, three keys are used to set up the SSL connection: the public, private, and session keys. Anything encrypted with the public key can only be decrypted with the private key, and vice versa.
+Because encrypting and decrypting with private and public key takes a lot of processing power, they are only used during the SSL Handshake to create a symmetric session key. After the secure connection is made, the session key is used to encrypt all transmitted data.
+ 
+1.	Browser connects to a web server (website) secured with SSL (https). Browser requests that the server identify itself.
+2.	Server sends a copy of its SSL Certificate, including the server’s public key.
+3.	Browser checks the certificate root against a list of trusted CAs and that the certificate is unexpired, unrevoked, and that its common name is valid for the website that it is connecting to. If the browser trusts the certificate, it creates, encrypts, and sends back a symmetric session key using the server’s public key.
+4.	Server decrypts the symmetric session key using its private key and sends back an acknowledgement encrypted with the session key to start the encrypted session.
+5.	Server and Browser now encrypt all transmitted data with the session key
+
+
 - Sta je to "kriptografija"?
+
+Cryptography (from Greek kryptós - "hidden, secret" and graphein - "to write") is the practice and study of techniques for secure communication in the presence of third parties called adversaries. More generally, cryptography is about constructing and analyzing protocols that prevent third parties or the public from reading private messages. Applications of cryptography include electronic commerce, chip-based payment cards, digital currencies, computer passwords, and military communications.
+
+Encryption is a process through which information is secured by converting into a code to prevent unauthorized usage. Decryption is the process of decoding the information to read the original information.
+
+Symmetric-key cryptography refers to encryption methods in which both the sender and receiver share the same key (or, less commonly, in which their keys are different, but related in an easily computable way). Examples of popular symmetric-key algorithms include Twofish, Serpent, AES (Rijndael), Blowfish, CAST5, Kuznyechik, RC4, 3DES, Skipjack, Safer+/++ (Bluetooth), and IDEA.[6][7]
+
+
+
+![symmetric key cryptography](https://www.ibm.com/support/knowledgecenter/en/SSB23S_1.1.0.14/gtps7/ssldig01.gif)
+
+Asymmetric cryptography, also known as public key cryptography, uses public and private keys to encrypt and decrypt data. The keys are simply large numbers that have been paired together but are not identical (asymmetric). One key in the pair can be shared with everyone; it is called the public key. The other key in the pair is kept secret; it is called the private key. Either of the keys can be used to encrypt a message; the opposite key from the one used to encrypt the message is used for decryption. Examples of popular symmetric-key algorithms- RSA and DSA ( two of the most popular digital signature schemes)
+
+![asymmetric cryptography](https://www.ibm.com/support/knowledgecenter/en/SSFKSJ_9.0.0/com.ibm.mq.sec.doc/q009800b.gif)
+
+A cryptographic hash function is a kind of algorithm that can be run on a piece of data, like an individual file or a password, to produce a value called a checksum.
+
+The main use of a cryptographic hash function is to verify the authenticity of a piece of data. Two files can be assured to be identical only if the checksums generated from each file, using the same cryptographic hash function, are identical.
+
+Some commonly used cryptographic hash functions include MD5 and SHA-1, though many others also exist.
+
+![hash function](http://freecontent.manning.com/wp-content/uploads/Rosenbaum_CHaB_02.png)
+
+
 - Navesti osnovne elemente web security-ja.
 - Koji su glavni problemi _networking_-a?
 - Sta je to **Garbage Collector**?
+
+Garbage collection is an automatic memory management feature in many modern programming languages. In older programming languages,  allocating and freeing memory is done manually by the programmer. Because this process is manually controlled, human error can introduce bugs in the code. Programs with an automatic garbage collector (GC) try to eliminate these bugs by automatically detecting when a piece of data is no longer needed. A GC has two goals: any unused memory should be freed, and no memory should be freed unless the program will not use it anymore.
+
+
 - Koja je razlika izmedju "Pass by Value" i "Pass by Reference"?
 - Koja je razlika izmedju interpretera i kompajlera?
+
+A compiler is a software program that transforms high-level source code that is written by a developer in a high-level programming language into a low level object code (binary code) in machine language, which can be understood by the processor.
+Interpreter is a program that directly executes instructions written in a programming language.
+
+![interpreter vs compiler](http://2.bp.blogspot.com/-52z40WcvZIg/T_fkh_8tREI/AAAAAAAAAF0/gL8ftE8FrP8/s1600/interpreter.gif)
+
+
 - SOLID
 - DRY
 - KISS
 - Programske paradigme (procedularno programiranje, objektno orjentisano programiranje, funkcionalno programiranje, deklerativno programiranje)
 - Abstract class vs interface
+
+When we create an interface, we are basically creating a set of methods without any implementation that must be overridden by the implemented classes. The advantage is that it provides a way for a class to be a part of two classes: one from inheritance hierarchy and one from the interface.
+
+When we create an abstract class, we are creating a base class that might have one or more completed methods but at least one or more methods are left uncompleted and declared abstract. If all the methods of an abstract class are uncompleted then it is same as an interface. The purpose of an abstract class is to provide a base class definition for how a set of derived classes will work and then allow the programmers to fill the implementation in the derived classes.
+
+
 - Virtual method
+
+
 - Static method vs instance method
 - Method overload vs override
 - Design patterns (singleton, factory, decorator)
