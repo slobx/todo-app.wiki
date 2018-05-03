@@ -25,16 +25,16 @@ A microprocessor analyzes the position of the keys pressed and sends this inform
 
 - Sta je to `virtuelna memorija`?
 
-Because your computer has a finite amount of RAM, it is possible to run out of memory when too many programs are running at one time. This is where virtual memory comes in. Virtual memory increases the available memory your computer has by enlarging the "address space," or places in memory where data can be stored. It does this by using hard disk space for additional memory allocation. However, since the hard drive is much slower than the RAM, data stored in virtual memory must be mapped back to real memory in order to be used.
+**_Because your computer has a finite amount of RAM, it is possible to run out of memory when too many programs are running at one time. This is where virtual memory comes in. Virtual memory increases the available memory your computer has by enlarging the "address space," or places in memory where data can be stored. It does this by using hard disk space for additional memory allocation. However, since the hard drive is much slower than the RAM, data stored in virtual memory must be mapped back to real memory in order to be used._**
 
-The process of mapping data back and forth between the hard drive and the RAM takes longer than accessing it directly from the memory. This means that the more virtual memory is used, the more it will slow your computer down. While virtual memory enables your computer to run more programs than it could otherwise, it is best to have as much physical memory as possible. This allows your computer to run most programs directly from the RAM, avoiding the need to use virtual memory.
+**_The process of mapping data back and forth between the hard drive and the RAM takes longer than accessing it directly from the memory. This means that the more virtual memory is used, the more it will slow your computer down. While virtual memory enables your computer to run more programs than it could otherwise, it is best to have as much physical memory as possible. This allows your computer to run most programs directly from the RAM, avoiding the need to use virtual memory._**
 
 ![virtual memory](http://www.teach-ict.com/2016/images/diagrams/memory_virtualmemory.png)
 
 
 - Opisati razliku izmedju **process**-a i **thread**-a.
 
-A process is an instance of a program that is being executed. It contains the program code and its current activity. A program is a collection of instructions; a process is the actual execution of those instructions. A thread is a component of a process.The threads are made of and exist within a process; every process has at least one. Multiple threads can also exist in a process and share resources such as memory, which helps in efficient communication between threads,  while each process has its own memory space.
+**_A process is an instance of a program that is being executed. It contains the program code and its current activity. A program is a collection of instructions; a process is the actual execution of those instructions. A thread is a component of a process.The threads are made of and exist within a process; every process has at least one. Multiple threads can also exist in a process and share resources such as memory, which helps in efficient communication between threads,  while each process has its own memory space._**
 
 ![process vs thread](http://www.differencebetween.info/sites/default/files/images/4/thread.jpg)
 
@@ -43,17 +43,17 @@ A process is an instance of a program that is being executed. It contains the pr
 - Sta je to **spooling**?
 - Opisati razliku izmedju **TCP/IP** i **UDP** protokola.
 
-Both TCP and UDP are protocols used for sending bits of data — known as packets — over the Internet. They both build on top of the Internet protocol.
-Tcp stands for Transmission Control Protocol. It is a connection oriented and reliable protocol. Packets sent with TCP are tracked so no data is lost or corrupted in transit.TCP guarantees the recipient will receive the packets in order by numbering them. The recipient sends messages back to the sender saying it received the messages. If the sender does not get a correct response, it will resend the packets to ensure the recipient received them. Packets are also checked for errors. 
-UDP stands for User Datagram Protocol. The UDP protocol works similarly to TCP, but it throws all the error-checking stuff out. When using UDP, packets are just sent to the recipient. The sender will not wait to make sure the recipient received the packet — it will just continue sending the next packets. If some UDP packets is missing recipient can not ask for those packets again.There is no guarantee of getting all the packets and there is no way to ask for a packet again if some is missing, but losing all this overhead means the computers can communicate more quickly.UDP is used when speed is desirable and error correction is not necessary.
+**_Both TCP and UDP are protocols used for sending bits of data — known as packets — over the Internet. They both build on top of the Internet protocol._**
+**_TCP stands for Transmission Control Protocol. It is a connection oriented and reliable protocol. Packets sent with TCP are tracked so no data is lost or corrupted in transit.TCP guarantees the recipient will receive the packets in order by numbering them. The recipient sends messages back to the sender saying it received the messages. If the sender does not get a correct response, it will resend the packets to ensure the recipient received them. Packets are also checked for errors. _**
+**_UDP stands for User Datagram Protocol. The UDP protocol works similarly to TCP, but it throws all the error-checking stuff out. When using UDP, packets are just sent to the recipient. The sender will not wait to make sure the recipient received the packet — it will just continue sending the next packets. If some UDP packets is missing recipient can not ask for those packets again.There is no guarantee of getting all the packets and there is no way to ask for a packet again if some is missing, but losing all this overhead means the computers can communicate more quickly.UDP is used when speed is desirable and error correction is not necessary._**
 
 ![tcp vs udp](https://microchip.wdfiles.com/local--files/tcpip:tcp-vs-udp/TCP_vs_UDP.JPG)
 
 
 - Koja je razlika izmedju **IP4** i **IP6** protokola?
 
-IPv4 stands for Internet Protocol version 4. IPv6 is the sixth revision to the Internet Protocol and the successor to IPv4. It functions similarly to IPv4 in that it provides the unique, numerical IP addresses necessary for Internet-enabled devices to communicate. However, it does sport one major difference: it utilizes 128-bit addresses.
-IPv4 uses 32 bits for its Internet addresses. That means it can support 2^32 IP addresses in total — around 4.29 billion. That may seem like a lot, but all 4.29 billion IP addresses have now been assigned to various institutions, leading to the crisis we face today. IPv6 utilizes 128-bit Internet addresses. Therefore, it can support 2^128 Internet addresse.So there are more than enough IPv6 addresses to keep the Internet operational for a very, very long time.
+**_IPv4 stands for Internet Protocol version 4. IPv6 is the sixth revision to the Internet Protocol and the successor to IPv4. It functions similarly to IPv4 in that it provides the unique, numerical IP addresses necessary for Internet-enabled devices to communicate. However, it does sport one major difference: it utilizes 128-bit addresses.
+IPv4 uses 32 bits for its Internet addresses. That means it can support 2^32 IP addresses in total — around 4.29 billion. That may seem like a lot, but all 4.29 billion IP addresses have now been assigned to various institutions, leading to the crisis we face today. IPv6 utilizes 128-bit Internet addresses. Therefore, it can support 2^128 Internet addresse.So there are more than enough IPv6 addresses to keep the Internet operational for a very, very long time._**
 
 ![ip4 vs ip6](https://www.juniper.net/assets/img/misc/ipv4-vs-ipv6.png)
 
@@ -63,20 +63,20 @@ IPv4 uses 32 bits for its Internet addresses. That means it can support 2^32 IP 
 - Sta je to **ephemeral port**?
 - Sta je to **HTTPS**?
 
-Hyper Text Transfer Protocol Secure (HTTPS) is the secure version of HTTP, the protocol over which data is sent between your browser and the website that you are connected to. The 'S' at the end of HTTPS stands for 'Secure'. It means all communications between your browser and the website are encrypted. HTTPS is often used to protect highly confidential online transactions like online banking and online shopping order forms.
+**_Hyper Text Transfer Protocol Secure (HTTPS) is the secure version of HTTP, the protocol over which data is sent between your browser and the website that you are connected to. The 'S' at the end of HTTPS stands for 'Secure'. It means all communications between your browser and the website are encrypted. HTTPS is often used to protect highly confidential online transactions like online banking and online shopping order forms._**
 
 ![](https://www.instantssl.com/images/http-vs-https.png)
 
-When a browser attempts to access a website that is secured by SSL, the browser and the web server establish an SSL connection using a process called an “SSL Handshake” (see diagram below). Note that the SSL Handshake is invisible to the user and happens instantaneously.
+**_When a browser attempts to access a website that is secured by SSL, the browser and the web server establish an SSL connection using a process called an “SSL Handshake” (see diagram below). Note that the SSL Handshake is invisible to the user and happens instantaneously.
 Essentially, three keys are used to set up the SSL connection: the public, private, and session keys. Anything encrypted with the public key can only be decrypted with the private key, and vice versa.
-Because encrypting and decrypting with private and public key takes a lot of processing power, they are only used during the SSL Handshake to create a symmetric session key. After the secure connection is made, the session key is used to encrypt all transmitted data.
+Because encrypting and decrypting with private and public key takes a lot of processing power, they are only used during the SSL Handshake to create a symmetric session key. After the secure connection is made, the session key is used to encrypt all transmitted data._**
  
 
-1.	Browser connects to a web server (website) secured with SSL (https). Browser requests that the server identify itself.
+**_1.	Browser connects to a web server (website) secured with SSL (https). Browser requests that the server identify itself.
 2.	Server sends a copy of its SSL Certificate, including the server’s public key.
 3.	Browser checks the certificate root against a list of trusted CAs and that the certificate is unexpired, unrevoked, and that its common name is valid for the website that it is connecting to. If the browser trusts the certificate, it creates, encrypts, and sends back a symmetric session key using the server’s public key.
 4.	Server decrypts the symmetric session key using its private key and sends back an acknowledgement encrypted with the session key to start the encrypted session.
-5.	Server and Browser now encrypt all transmitted data with the session key
+5.	Server and Browser now encrypt all transmitted data with the session key_**
 
 
 - Sta je to "kriptografija"?
