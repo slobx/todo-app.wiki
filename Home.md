@@ -1,7 +1,7 @@
 # General Programming
 - Opisati standardnu arhitekturu racunara.
 
-_**   Computer architecture is a specification detailing how a set of software and hardware technology standards interact to form a computer system or platform. In short, computer architecture refers to how a computer system is designed and what technologies it is compatible with. The main components in a typical computer system are the processor, memory, input/output devices, and the communication channels that connect them.**_
+**_Computer architecture is a specification detailing how a set of software and hardware technology standards interact to form a computer system or platform. In short, computer architecture refers to how a computer system is designed and what technologies it is compatible with. The main components in a typical computer system are the processor, memory, input/output devices, and the communication channels that connect them._**
 
 
 _**The processor is the workhorse of the system; it is the component that executes a program by performing arithmetic and logical operations on data. It is the only component that creates new information by combining or modifying current information. In a typical system there will be only one processor, known at the central processing unit, or CPU. Modern high performance systems, for example vector processors and parallel processors, often have more than one processor. Systems with only one processor are serial processors, or, especially among computational scientists, scalar processors.**_
