@@ -14,6 +14,15 @@ _**Memory is a passive component that simply stores information until it is requ
 **_The communication channels that tie the system together can either be simple links that connect two devices or more complex switches that interconnect several components and allow any two of them to communicate at a given point in time. When a switch is configured to allow two devices to exchange information, all other devices that rely on the switch are blocked, i.e. they must wait until the switch can be reconfigured._**
 
 - Navesti tipove memorija koje su u upotrebi pri radu racunara.
+
+_**Memory can be either volatile and non-volatile memory.**_
+_**Volatile memory has several uses including as main memory. In addition to usually being faster than forms of mass storage such as a hard disk drive, volatility can protect sensitive information as it becomes unavailable on power-down. Most of the general-purpose random-access memory (RAM) is volatile**_
+_**Non-volatile memory is typically used for the task of secondary storage, or long-term persistent storage. The most widely used form of primary storage today is a volatile form of random access memory (RAM), meaning that when the computer is shut down, anything contained in RAM is lost. However, most forms of non-volatile memory have limitations that make them unsuitable for use as primary storage. Typically, non-volatile memory costs more, provides lower performance, or has worse write endurance than volatile random access memory.**_
+![Types of memory](https://image.slidesharecdn.com/pdtvi-161014030427/95/memories-26-638.jpg?cb=1476414525)
+
+Non-volatile data storage can be categorized into electrically addressed systems (read-only memory) and mechanically addressed systems (hard disks, optical disc, magnetic tape, holographic memory, and such).[7][8] Electrically addressed systems are expensive, but fast, whereas mechanically addressed systems have a low price per bit, but are slow.
+
+
 - Opisati ciklus izvrsavanja instrukcija u procesoru.
 - Sta se desava kada se na kucistu racunara pritisne "power" dugme?
 - Sta se desava kada se pritisne tipka na tastaturi?
