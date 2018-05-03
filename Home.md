@@ -72,34 +72,34 @@ Essentially, three keys are used to set up the SSL connection: the public, priva
 Because encrypting and decrypting with private and public key takes a lot of processing power, they are only used during the SSL Handshake to create a symmetric session key. After the secure connection is made, the session key is used to encrypt all transmitted data._**
  
 
-**_1.	Browser connects to a web server (website) secured with SSL (https). Browser requests that the server identify itself.
+1.	Browser connects to a web server (website) secured with SSL (https). Browser requests that the server identify itself.
 2.	Server sends a copy of its SSL Certificate, including the server’s public key.
 3.	Browser checks the certificate root against a list of trusted CAs and that the certificate is unexpired, unrevoked, and that its common name is valid for the website that it is connecting to. If the browser trusts the certificate, it creates, encrypts, and sends back a symmetric session key using the server’s public key.
 4.	Server decrypts the symmetric session key using its private key and sends back an acknowledgement encrypted with the session key to start the encrypted session.
-5.	Server and Browser now encrypt all transmitted data with the session key_**
+5.	Server and Browser now encrypt all transmitted data with the session key
 
 
 - Sta je to "kriptografija"?
 
-Cryptography (from Greek kryptós - "hidden, secret" and graphein - "to write") is the practice and study of techniques for secure communication in the presence of third parties called adversaries. More generally, cryptography is about constructing and analyzing protocols that prevent third parties or the public from reading private messages. Applications of cryptography include electronic commerce, chip-based payment cards, digital currencies, computer passwords, and military communications.
+**_Cryptography (from Greek kryptós - "hidden, secret" and graphein - "to write") is the practice and study of techniques for secure communication in the presence of third parties called adversaries. More generally, cryptography is about constructing and analyzing protocols that prevent third parties or the public from reading private messages. Applications of cryptography include electronic commerce, chip-based payment cards, digital currencies, computer passwords, and military communications._**
 
-Encryption is a process through which information is secured by converting into a code to prevent unauthorized usage. Decryption is the process of decoding the information to read the original information.
+**_Encryption is a process through which information is secured by converting into a code to prevent unauthorized usage. Decryption is the process of decoding the information to read the original information._**
 
-Symmetric-key cryptography refers to encryption methods in which both the sender and receiver share the same key (or, less commonly, in which their keys are different, but related in an easily computable way). Examples of popular symmetric-key algorithms include Twofish, Serpent, AES (Rijndael), Blowfish, CAST5, Kuznyechik, RC4, 3DES, Skipjack, Safer+/++ (Bluetooth), and IDEA.[6][7]
+**_Symmetric-key cryptography refers to encryption methods in which both the sender and receiver share the same key (or, less commonly, in which their keys are different, but related in an easily computable way). Examples of popular symmetric-key algorithms include Twofish, Serpent, AES (Rijndael), Blowfish, CAST5, Kuznyechik, RC4, 3DES, Skipjack, Safer+/++ (Bluetooth), and IDEA._**
 
 
 
 ![symmetric key cryptography](https://www.ibm.com/support/knowledgecenter/en/SSB23S_1.1.0.14/gtps7/ssldig01.gif)
 
-Asymmetric cryptography, also known as public key cryptography, uses public and private keys to encrypt and decrypt data. The keys are simply large numbers that have been paired together but are not identical (asymmetric). One key in the pair can be shared with everyone; it is called the public key. The other key in the pair is kept secret; it is called the private key. Either of the keys can be used to encrypt a message; the opposite key from the one used to encrypt the message is used for decryption. Examples of popular symmetric-key algorithms- RSA and DSA ( two of the most popular digital signature schemes)
+**_Asymmetric cryptography, also known as public key cryptography, uses public and private keys to encrypt and decrypt data. The keys are simply large numbers that have been paired together but are not identical (asymmetric). One key in the pair can be shared with everyone; it is called the public key. The other key in the pair is kept secret; it is called the private key. Either of the keys can be used to encrypt a message; the opposite key from the one used to encrypt the message is used for decryption. Examples of popular symmetric-key algorithms- RSA and DSA ( two of the most popular digital signature schemes)_**
 
 ![asymmetric cryptography](https://www.ibm.com/support/knowledgecenter/en/SSFKSJ_9.0.0/com.ibm.mq.sec.doc/q009800b.gif)
 
-A cryptographic hash function is a kind of algorithm that can be run on a piece of data, like an individual file or a password, to produce a value called a checksum.
+**_A cryptographic hash function is a kind of algorithm that can be run on a piece of data, like an individual file or a password, to produce a value called a checksum._**
 
-The main use of a cryptographic hash function is to verify the authenticity of a piece of data. Two files can be assured to be identical only if the checksums generated from each file, using the same cryptographic hash function, are identical.
+**_The main use of a cryptographic hash function is to verify the authenticity of a piece of data. Two files can be assured to be identical only if the checksums generated from each file, using the same cryptographic hash function, are identical._**
 
-Some commonly used cryptographic hash functions include MD5 and SHA-1, though many others also exist.
+**_Some commonly used cryptographic hash functions include MD5 and SHA-1, though many others also exist._**
 
 ![hash function](http://freecontent.manning.com/wp-content/uploads/Rosenbaum_CHaB_02.png)
 
@@ -108,14 +108,14 @@ Some commonly used cryptographic hash functions include MD5 and SHA-1, though ma
 - Koji su glavni problemi _networking_-a?
 - Sta je to **Garbage Collector**?
 
-Garbage collection is an automatic memory management feature in many modern programming languages. In older programming languages,  allocating and freeing memory is done manually by the programmer. Because this process is manually controlled, human error can introduce bugs in the code. Programs with an automatic garbage collector (GC) try to eliminate these bugs by automatically detecting when a piece of data is no longer needed. A GC has two goals: any unused memory should be freed, and no memory should be freed unless the program will not use it anymore.
+**_Garbage collection is an automatic memory management feature in many modern programming languages. In older programming languages,  allocating and freeing memory is done manually by the programmer. Because this process is manually controlled, human error can introduce bugs in the code. Programs with an automatic garbage collector (GC) try to eliminate these bugs by automatically detecting when a piece of data is no longer needed. A GC has two goals: any unused memory should be freed, and no memory should be freed unless the program will not use it anymore._**
 
 
 - Koja je razlika izmedju "Pass by Value" i "Pass by Reference"?
 - Koja je razlika izmedju interpretera i kompajlera?
 
-A compiler is a software program that transforms high-level source code that is written by a developer in a high-level programming language into a low level object code (binary code) in machine language, which can be understood by the processor.
-Interpreter is a program that directly executes instructions written in a programming language.
+**_A compiler is a software program that transforms high-level source code that is written by a developer in a high-level programming language into a low level object code (binary code) in machine language, which can be understood by the processor.
+Interpreter is a program that directly executes instructions written in a programming language._**
 
 ![interpreter vs compiler](http://2.bp.blogspot.com/-52z40WcvZIg/T_fkh_8tREI/AAAAAAAAAF0/gL8ftE8FrP8/s1600/interpreter.gif)
 
@@ -126,16 +126,16 @@ Interpreter is a program that directly executes instructions written in a progra
 - Programske paradigme (procedularno programiranje, objektno orjentisano programiranje, funkcionalno programiranje, deklerativno programiranje)
 - Abstract class vs interface
 
-When we create an interface, we are basically creating a set of methods without any implementation that must be overridden by the implemented classes. The advantage is that it provides a way for a class to be a part of two classes: one from inheritance hierarchy and one from the interface.
+**_When we create an interface, we are basically creating a set of methods without any implementation that must be overridden by the implemented classes. The advantage is that it provides a way for a class to be a part of two classes: one from inheritance hierarchy and one from the interface._**
 
-When we create an abstract class, we are creating a base class that might have one or more completed methods but at least one or more methods are left uncompleted and declared abstract. If all the methods of an abstract class are uncompleted then it is same as an interface. The purpose of an abstract class is to provide a base class definition for how a set of derived classes will work and then allow the programmers to fill the implementation in the derived classes.
+**_When we create an abstract class, we are creating a base class that might have one or more completed methods but at least one or more methods are left uncompleted and declared abstract. If all the methods of an abstract class are uncompleted then it is same as an interface. The purpose of an abstract class is to provide a base class definition for how a set of derived classes will work and then allow the programmers to fill the implementation in the derived classes._**
 
 
 - Virtual method
 
-A virtual method is a declared class method that allows overriding by a method with the same derived class signature. Virtual methods are tools used to implement the polymorphism feature of an object-oriented language. A virtual method is used to override specified base class implementation when a runtime object is of the derived type. Thus, virtual methods facilitate the consistent functionality of a related object set.
+**_A virtual method is a declared class method that allows overriding by a method with the same derived class signature. Virtual methods are tools used to implement the polymorphism feature of an object-oriented language. A virtual method is used to override specified base class implementation when a runtime object is of the derived type. Thus, virtual methods facilitate the consistent functionality of a related object set.
 An example of a virtual method implementation is classes Manager and Clerk, derived from the base class Employee with a CalculateSalary virtual method, which may be overridden in derived classes with the necessary logic for the appropriate type. A list of Employee type objects may be called at runtime to calculate a salary - without knowing the specific implementation type.
-A pure virtual method is a virtual method that mandates a derived class to implement a method and does not allow instantiation of the base class, or abstract class.
+A pure virtual method is a virtual method that mandates a derived class to implement a method and does not allow instantiation of the base class, or abstract class._**
 
 
 - Static method vs instance method
