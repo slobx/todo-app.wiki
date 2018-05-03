@@ -31,11 +31,13 @@ The process of mapping data back and forth between the hard drive and the RAM ta
 
 ![virtual memory](http://www.teach-ict.com/2016/images/diagrams/memory_virtualmemory.png)
 
+
 - Opisati razliku izmedju **process**-a i **thread**-a.
 
 A process is an instance of a program that is being executed. It contains the program code and its current activity. A program is a collection of instructions; a process is the actual execution of those instructions. A thread is a component of a process.The threads are made of and exist within a process; every process has at least one. Multiple threads can also exist in a process and share resources such as memory, which helps in efficient communication between threads,  while each process has its own memory space.
 
 ![process vs thread](http://www.differencebetween.info/sites/default/files/images/4/thread.jpg)
+
 
 - Koja je razlika izmedju **multiprocessing**-a i **multithreading**-a?
 - Sta je to **spooling**?
@@ -69,6 +71,7 @@ When a browser attempts to access a website that is secured by SSL, the browser 
 Essentially, three keys are used to set up the SSL connection: the public, private, and session keys. Anything encrypted with the public key can only be decrypted with the private key, and vice versa.
 Because encrypting and decrypting with private and public key takes a lot of processing power, they are only used during the SSL Handshake to create a symmetric session key. After the secure connection is made, the session key is used to encrypt all transmitted data.
  
+
 1.	Browser connects to a web server (website) secured with SSL (https). Browser requests that the server identify itself.
 2.	Server sends a copy of its SSL Certificate, including the server’s public key.
 3.	Browser checks the certificate root against a list of trusted CAs and that the certificate is unexpired, unrevoked, and that its common name is valid for the website that it is connecting to. If the browser trusts the certificate, it creates, encrypts, and sends back a symmetric session key using the server’s public key.
