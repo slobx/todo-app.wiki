@@ -39,6 +39,8 @@ _**3. Execute the instruction: The control unit of the CPU passes the decoded in
 
 _**The cycle is then repeated.**_
 
+![basic instrucition cycle](http://techandscience.com/techblog/ShowArticle.aspx?ID=2568)
+
 - Sta se desava kada se na kucistu racunara pritisne "power" dugme?
 - Sta se desava kada se pritisne tipka na tastaturi?
 
