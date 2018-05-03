@@ -53,7 +53,7 @@ UDP stands for User Datagram Protocol. The UDP protocol works similarly to TCP, 
 IPv4 stands for Internet Protocol version 4. IPv6 is the sixth revision to the Internet Protocol and the successor to IPv4. It functions similarly to IPv4 in that it provides the unique, numerical IP addresses necessary for Internet-enabled devices to communicate. However, it does sport one major difference: it utilizes 128-bit addresses.
 IPv4 uses 32 bits for its Internet addresses. That means it can support 2^32 IP addresses in total — around 4.29 billion. That may seem like a lot, but all 4.29 billion IP addresses have now been assigned to various institutions, leading to the crisis we face today. IPv6 utilizes 128-bit Internet addresses. Therefore, it can support 2^128 Internet addresse.So there are more than enough IPv6 addresses to keep the Internet operational for a very, very long time.
 
-![ip4 vs ip6](https://gyires.inf.unideb.hu/GyBITT/08/images/ipv4ipv6.jpg)
+![ip4 vs ip6](https://www.juniper.net/assets/img/misc/ipv4-vs-ipv6.png)
 
 
 - Sta je to **DNS**?
@@ -129,6 +129,10 @@ When we create an abstract class, we are creating a base class that might have o
 
 
 - Virtual method
+
+A virtual method is a declared class method that allows overriding by a method with the same derived class signature. Virtual methods are tools used to implement the polymorphism feature of an object-oriented language. A virtual method is used to override specified base class implementation when a runtime object is of the derived type. Thus, virtual methods facilitate the consistent functionality of a related object set.
+An example of a virtual method implementation is classes Manager and Clerk, derived from the base class Employee with a CalculateSalary virtual method, which may be overridden in derived classes with the necessary logic for the appropriate type. A list of Employee type objects may be called at runtime to calculate a salary - without knowing the specific implementation type.
+A pure virtual method is a virtual method that mandates a derived class to implement a method and does not allow instantiation of the base class, or abstract class.
 
 
 - Static method vs instance method
