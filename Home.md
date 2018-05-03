@@ -1,6 +1,7 @@
 # General Programming
 - Opisati standardnu arhitekturu racunara.
-   _Computer architecture is a specification detailing how a set of software and hardware technology standards interact to form a computer system or platform. In short, computer architecture refers to how a computer system is designed and what technologies it is compatible with_
+
+   _**Computer architecture is a specification detailing how a set of software and hardware technology standards interact to form a computer system or platform. In short, computer architecture refers to how a computer system is designed and what technologies it is compatible with**_
 - Navesti tipove memorija koje su u upotrebi pri radu racunara.
 - Opisati ciklus izvrsavanja instrukcija u procesoru.
 - Sta se desava kada se na kucistu racunara pritisne "power" dugme?
