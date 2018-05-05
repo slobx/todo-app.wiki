@@ -162,7 +162,13 @@ Interpreter is a program that directly executes instructions written in a progra
 
 - SOLID
 
-**_S - Single-reposibility principle A class should have one and only reason to change, meaning that a class should have only one job O - Open-closed principle Object or entties should be open for extension, but closed for modification. L - Liskov substitutuion principle Functions that use pointers to base classes must be able to use objects of derived classes without knowing it. https://www.tomdalling.com/blog/software-design/solid-class-design-the-liskov-substitution-principle/ Derived classes must be substitutable for their base classes. I - Interface segregation principle A client should never be forced to implement an interface that it doesn’t use or clients shouldn’t forced to depend on methods they do not use D - Depedency Inversion principle High-level modules should not depend on low-level modules. Both should depend on abstractions. Abstractions should not depend upon details. Details should depend upon abstractions. https://hackernoon.com/solid-principles-made-easy-67b1246bcdf https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design_**
+**_S - Single-reposibility principle A class should have one and only reason to change, meaning that a class should have only one job 
+O - Open-closed principle Object or entties should be open for extension, but closed for modification. 
+L - Liskov substitutuion principle Functions that use pointers to base classes must be able to use objects of derived classes without knowing it. https://www.tomdalling.com/blog/software-design/solid-class-design-the-liskov-substitution-principle/ Derived classes must be substitutable for their base classes. 
+I - Interface segregation principle A client should never be forced to implement an interface that it doesn’t use or clients shouldn’t forced to depend on methods they do not use 
+D - Depedency Inversion principle High-level modules should not depend on low-level modules. Both should depend on abstractions. Abstractions should not depend upon details. Details should depend upon abstractions._**
+[Solid-principles](https://hackernoon.com/solid-principles-made-easy-67b1246bcdf) 
+[S-o-l-i-d the first five letters](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design)
 
 - DRY
 - KISS
