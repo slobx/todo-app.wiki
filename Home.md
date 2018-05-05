@@ -145,9 +145,9 @@ Because encrypting and decrypting with private and public key takes a lot of pro
 
 - Koja je razlika izmedju "Pass by Value" i "Pass by Reference"?
 
-**_Pass by value - a: the value of the function parameter is copied into another location of your memory, and when accessing or modifying the variable within your function, only the copy is accessed/modified and the original value is left untouched. Pass by reference: the memory address of the variable (a pointer to the memory location) is passed to the function. http://www.mathwarehouse.com/programming/passing-by-value-vs-by-reference-visual-explanation.php
-
-https://codeburst.io/javascript-passing-by-value-vs-reference-explained-in-plain-english-8d00fd06a47c_**
+**_Pass by value - a: the value of the function parameter is copied into another location of your memory, and when accessing or modifying the variable within your function, only the copy is accessed/modified and the original value is left untouched. Pass by reference: the memory address of the variable (a pointer to the memory location) is passed to the function._** 
+http://www.mathwarehouse.com/programming/passing-by-value-vs-by-reference-visual-explanation.php
+https://codeburst.io/javascript-passing-by-value-vs-reference-explained-in-plain-english-8d00fd06a47c
 
 - Koja je razlika izmedju interpretera i kompajlera?
 
