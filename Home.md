@@ -144,6 +144,11 @@ Because encrypting and decrypting with private and public key takes a lot of pro
 
 
 - Koja je razlika izmedju "Pass by Value" i "Pass by Reference"?
+
+**_Pass by value - a: the value of the function parameter is copied into another location of your memory, and when accessing or modifying the variable within your function, only the copy is accessed/modified and the original value is left untouched. Pass by reference: the memory address of the variable (a pointer to the memory location) is passed to the function. http://www.mathwarehouse.com/programming/passing-by-value-vs-by-reference-visual-explanation.php
+
+https://codeburst.io/javascript-passing-by-value-vs-reference-explained-in-plain-english-8d00fd06a47c_**
+
 - Koja je razlika izmedju interpretera i kompajlera?
 
 **_A compiler is a software program that transforms high-level source code that is written by a developer in a high-level programming language into a low level object code (binary code) in machine language, which can be understood by the processor.
@@ -153,6 +158,9 @@ Interpreter is a program that directly executes instructions written in a progra
 
 
 - SOLID
+
+**_S - Single-reposibility principle A class should have one and only reason to change, meaning that a class should have only one job O - Open-closed principle Object or entties should be open for extension, but closed for modification. L - Liskov substitutuion principle Functions that use pointers to base classes must be able to use objects of derived classes without knowing it. https://www.tomdalling.com/blog/software-design/solid-class-design-the-liskov-substitution-principle/ Derived classes must be substitutable for their base classes. I - Interface segregation principle A client should never be forced to implement an interface that it doesn’t use or clients shouldn’t forced to depend on methods they do not use D - Depedency Inversion principle High-level modules should not depend on low-level modules. Both should depend on abstractions. Abstractions should not depend upon details. Details should depend upon abstractions. https://hackernoon.com/solid-principles-made-easy-67b1246bcdf https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design_**
+
 - DRY
 - KISS
 - Programske paradigme (procedularno programiranje, objektno orjentisano programiranje, funkcionalno programiranje, deklerativno programiranje)
