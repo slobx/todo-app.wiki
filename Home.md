@@ -171,11 +171,13 @@ D - Depedency Inversion principle High-level modules should not depend on low-le
 [S-o-l-i-d the first five letters](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design)
 
 - DRY
+
 _**DRY (do not repeat yourself) is a software development principle that aims to reduce code repetition. Each line of code must be maintained and represents a potential source of future bugs. Duplication of code increases the ability to create bugs and complicates the system. DRY is achieved by introducing software paternity and abstraction into an application.**_
 
 https://en.wikipedia.org/wiki/Don%27t_repeat_yourself http://programmer.97things.oreilly.com/wiki/index.php/Don't_Repeat_Yourself
 
 - KISS
+
 _**Keep It Simple Stupid Principle (KISS) - is a principle that understands that the systems best behave when they are simple designs. Applications that are overly complicated design in time become difficult to maintain, expand and upgrade**_
 _**https://www.techopedia.com/definition/20262/keep-it-simple-stupid-principle-kiss-principle**_
 
@@ -207,6 +209,7 @@ A pure virtual method is a virtual method that mandates a derived class to imple
 
 
 - Static method vs instance method
+
 https://www.geeksforgeeks.org/static-methods-vs-instance-methods-java/ https://stackoverflow.com/questions/11993077/difference-between-static-methods-and-instance-methods
 
 - Method overload vs override
@@ -215,6 +218,7 @@ _**Overloading is when several different methods in one class have the same name
 https://www.programcreek.com/2009/02/overriding-and-overloading-in-java-with-examples/ https://beginnersbook.com/2014/01/difference-between-method-overloading-and-overriding-in-java/
 
 - Design patterns (singleton, factory, decorator)
+
 https://en.wikipedia.org/wiki/Singleton_pattern 
 https://www.tutorialspoint.com/design_pattern/singleton_pattern.htm
 https://en.wikipedia.org/wiki/Factory_method_pattern 
@@ -223,6 +227,7 @@ https://en.wikipedia.org/wiki/Decorator_pattern
 https://www.tutorialspoint.com/design_pattern/decorator_pattern.htm
 
 - Sta je to `unit testing`?
+
 https://searchsoftwarequality.techtarget.com/definition/unit-testing https://www.tutorialspoint.com/software_testing_dictionary/unit_testing.htm
 
 - Sta je to Continuous Integration / Continuous Delivery? Kako se `unit testing` uklapa u CI/CD?
