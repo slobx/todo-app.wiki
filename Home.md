@@ -110,6 +110,15 @@ _**Creating a thread is economical as it shares the code and data of the process
 ![image](https://image.ibb.co/hGidM7/1.png)
 
 - Sta je to **spooling**?
+
+_**Spooling is a process in which data is temporarily held to be used and executed by a device, program or the system. Data is sent to and stored in memory or other volatile storage until the program or computer requests it for execution.**_
+
+_**"Spool" is technically an acronym for simultaneous peripheral operations online.**_
+
+_**Spooling works like a typical request queue or spool where data, instructions and processes from multiple sources are accumulated for execution later on. Generally, the spool is maintained on the computer’s physical memory, buffers or the I/O device-specific interrupts. The spool is processed in ascending order, working on the basis of a FIFO (first in, first out) algorithm.**_
+
+_**The most common implementation of spooling can be found in typical input/output devices such as the keyboard, mouse and printer. For example, in printer spooling, the documents/files that are sent to the printer are first stored in the memory or printer spooler. Once the printer is ready, it fetches the data from that spool and prints it.**_
+
 - Opisati razliku izmedju **TCP/IP** i **UDP** protokola.
 
 **_Both TCP and UDP are protocols used for sending bits of data — known as packets — over the Internet. They both build on top of the Internet protocol._**
