@@ -137,6 +137,7 @@ IPv4 uses 32 bits for its Internet addresses. That means it can support 2^32 IP 
 
 
 - Sta je to **DNS**?
+
 _**Domain Name Servers (DNS) are the Internet's equivalent of a phone book. They maintain a directory of domain names and translate them to Internet Protocol (IP) addresses.**_
 
 _**This is necessary because, although domain names are easy for people to remember, computers or machines, access websites based on IP addresses. **_
