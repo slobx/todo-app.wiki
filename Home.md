@@ -171,12 +171,24 @@ D - Depedency Inversion principle High-level modules should not depend on low-le
 [S-o-l-i-d the first five letters](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design)
 
 - DRY
+_**DRY (do not repeat yourself) is a software development principle that aims to reduce code repetition. Each line of code must be maintained and represents a potential source of future bugs. Duplication of code increases the ability to create bugs and complicates the system. DRY is achieved by introducing software paternity and abstraction into an application.**_
+
 https://en.wikipedia.org/wiki/Don%27t_repeat_yourself http://programmer.97things.oreilly.com/wiki/index.php/Don't_Repeat_Yourself
 
 - KISS
-https://www.techopedia.com/definition/20262/keep-it-simple-stupid-principle-kiss-principle
+_**Keep It Simple Stupid Principle (KISS) - is a principle that understands that the systems best behave when they are simple designs. Applications that are overly complicated design in time become difficult to maintain, expand and upgrade**_
+_**https://www.techopedia.com/definition/20262/keep-it-simple-stupid-principle-kiss-principle**_
 
 - Programske paradigme (procedularno programiranje, objektno orjentisano programiranje, funkcionalno programiranje, deklerativno programiranje)
+
+_**Programmatic paradigms are the classification of programming languages based on their characteristics. Some languages can be placed in multiple language paradigms. The basic paradigm are:**_
+_**Imperative programming - which allows "side effect" (the effects of execution eg the method are reflected on the condition and their effects are present even after the completion of the method execution),**_
+_**Object-oriented - grouped by code based on the state that modifies it**_
+_**Procedural - grouping code into functions**_
+_**Declaring - does not specify the order of performance of functions**_
+_**Functionally - which does not allow "side effect"**_
+_**Logical - which has a special style of the implementation model combined with a certain style of syntax and grammar**_
+_**Symbolic - programming that has a special style of syntax and grammar**_
 https://en.wikipedia.org/wiki/Programming_paradigm 
 https://www.mindmeister.com/36752844/programming-paradigms
 
@@ -198,6 +210,8 @@ A pure virtual method is a virtual method that mandates a derived class to imple
 https://www.geeksforgeeks.org/static-methods-vs-instance-methods-java/ https://stackoverflow.com/questions/11993077/difference-between-static-methods-and-instance-methods
 
 - Method overload vs override
+_**Overloading is when several different methods in one class have the same name but different input parameters. Overriding is when two methods have the same name and the same number of parameters is only one in the base class, and the other in the class that inherits, which allows this class that inherits that method to give specific behavior. Overloading is resolved in the compile-time. The compiler will know based on the parameters which method to invite. Overriding is resolved in run-time; only the execution method will invoke the right method depending on the instance being created (depending on whether the instance of the base class or inheritance class is created).**_
+
 https://www.programcreek.com/2009/02/overriding-and-overloading-in-java-with-examples/ https://beginnersbook.com/2014/01/difference-between-method-overloading-and-overriding-in-java/
 
 - Design patterns (singleton, factory, decorator)
