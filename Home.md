@@ -213,12 +213,16 @@ Because encrypting and decrypting with private and public key takes a lot of pro
 
 - Koja je razlika izmedju "Pass by Value" i "Pass by Reference"?
 
-**_Pass by value - The value of the function parameter is copied into another location of your memory, and when accessing or modifying the variable within your function, only the copy is accessed/modified and the original value is left untouched. When a parameter is passed by value, the caller and callee have two independent variables with the same value. If the callee modifies the parameter variable, the effect is not visible to the caller._**
+_**Passing by value means that the value of the function parameter is copied into another location of your memory, and when accessing or modifying the variable within your function, only the copy is accessed/modified and the original value is left untouched. The value in the memory is copied to another location to be used within the function**_
 
-**_Pass by reference: the memory address of the variable (a pointer to the memory location) is passed to the function. When a parameter is passed by reference, the caller and the callee use the same variable for the parameter. If the callee modifies the parameter variable, the effect is visible to the caller's variable._**
+_**Passing by reference means that the memory address of the variable (a pointer to the memory location) is passed to the function. This is unlike passing by value, where the value of a variable is passed on.**_
 
-[Passing by value vs by reference](http://www.mathwarehouse.com/programming/passing-by-value-vs-by-reference-visual-explanation.php)
-[JS-passing-by-value-vs-reference](https://codeburst.io/javascript-passing-by-value-vs-reference-explained-in-plain-english-8d00fd06a47c)
+![](http://www.mathwarehouse.com/programming/images/pass-by-reference-vs-pass-by-value-animation.gif)
+
+Links:
+
+1. [Passing by value vs by reference](http://www.mathwarehouse.com/programming/passing-by-value-vs-by-reference-visual-explanation.php)
+2. [JS-passing-by-value-vs-reference](https://codeburst.io/javascript-passing-by-value-vs-reference-explained-in-plain-english-8d00fd06a47c)
 
 - Koja je razlika izmedju interpretera i kompajlera?
 
@@ -230,24 +234,38 @@ Interpreter is a program that directly executes instructions written in a progra
 
 - SOLID
 
-**_S - Single-reposibility principle A class should have one and only reason to change, meaning that a class should have only one job 
-O - Open-closed principle Object or entties should be open for extension, but closed for modification. 
-L - Liskov substitutuion principle Functions that use pointers to base classes must be able to use objects of derived classes without knowing it. https://www.tomdalling.com/blog/software-design/solid-class-design-the-liskov-substitution-principle/ Derived classes must be substitutable for their base classes. 
-I - Interface segregation principle A client should never be forced to implement an interface that it doesn’t use or clients shouldn’t forced to depend on methods they do not use 
-D - Depedency Inversion principle High-level modules should not depend on low-level modules. Both should depend on abstractions. Abstractions should not depend upon details. Details should depend upon abstractions._**
-[Solid-principles](https://hackernoon.com/solid-principles-made-easy-67b1246bcdf) 
-[S-o-l-i-d the first five letters](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design)
+_**S - Single Responsibility Principle. A class should have one, and only one, reason to change, meaning that a class should have only one job **_
+
+_**O - Open-Closed Principle. Objects or entities should be open for extension, but closed for modification.**_
+
+_**L - Liskov Substitution Principle. Functions that use pointers to base classes must be able to use objects of derived classes without knowing it. Derived classes must be substitutable for their base classes.**_
+
+_**I -  Interface Segregation Principle. A client should never be forced to implement an interface that it doesn't use or clients shouldn't be forced to depend on methods they do not use.**_
+
+_**D - Dependency Inversion Principle. High level modules should not depend upon low level modules. Both should depend upon abstractions. Abstractions should not depend upon details. Details should depend upon abstractions.**_
+
+Links:
+
+1. [Solid-principles](https://hackernoon.com/solid-principles-made-easy-67b1246bcdf) 
+2. [S-o-l-i-d the first five letters](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design)
+3. [Solid class design](https://www.tomdalling.com/blog/software-design/solid-class-design-the-liskov-substitution-principle/)
 
 - DRY
 
-_**DRY (do not repeat yourself) is a software development principle that aims to reduce code repetition. Each line of code must be maintained and represents a potential source of future bugs. Duplication of code increases the ability to create bugs and complicates the system. DRY is achieved by introducing software paternity and abstraction into an application.**_
+_**Don't repeat yourself (DRY) is a principle of software development aimed at reducing repetition of software patterns. Every line of code that goes into an application must be maintained, and is a potential source of future bugs. Duplication needlessly bloats the codebase, resulting in more opportunities for bugs and adding accidental complexity to the system. DRY is achieved by introducing software patterns and abstraction into an application.**_
 
-https://en.wikipedia.org/wiki/Don%27t_repeat_yourself http://programmer.97things.oreilly.com/wiki/index.php/Don't_Repeat_Yourself
+Links:
+
+1. [DRY 1](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) 
+2. [DRY 2](http://programmer.97things.oreilly.com/wiki/index.php/Don't_Repeat_Yourself)
 
 - KISS
 
-_**Keep It Simple Stupid Principle (KISS) - is a principle that understands that the systems best behave when they are simple designs. Applications that are overly complicated design in time become difficult to maintain, expand and upgrade**_
-_**https://www.techopedia.com/definition/20262/keep-it-simple-stupid-principle-kiss-principle**_
+_**The "keep it simple stupid" (KISS) principle is a design rule that states that systems perform best when they have simple designs rather than complex ones. Applications that have too complicated designs eventually become difficult to maintain, expand and upgrade.**_
+
+Links:
+
+1. [KISS](https://www.techopedia.com/definition/20262/keep-it-simple-stupid-principle-kiss-principle)
 
 - Programske paradigme (procedularno programiranje, objektno orjentisano programiranje, funkcionalno programiranje, deklerativno programiranje)
 
