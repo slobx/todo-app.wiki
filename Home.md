@@ -251,16 +251,21 @@ _**https://www.techopedia.com/definition/20262/keep-it-simple-stupid-principle-k
 
 - Programske paradigme (procedularno programiranje, objektno orjentisano programiranje, funkcionalno programiranje, deklerativno programiranje)
 
-_**Programmatic paradigms are the classification of programming languages based on their characteristics. Some languages can be placed in multiple language paradigms. The basic paradigm are:**_
-_**Imperative programming - which allows "side effect" (the effects of execution eg the method are reflected on the condition and their effects are present even after the completion of the method execution),**_
-_**Object-oriented - grouped by code based on the state that modifies it**_
-_**Procedural - grouping code into functions**_
-_**Declaring - does not specify the order of performance of functions**_
-_**Functionally - which does not allow "side effect"**_
-_**Logical - which has a special style of the implementation model combined with a certain style of syntax and grammar**_
-_**Symbolic - programming that has a special style of syntax and grammar**_
-https://en.wikipedia.org/wiki/Programming_paradigm 
-https://www.mindmeister.com/36752844/programming-paradigms
+Programming paradigms are a way to classify programming languages based on their features. Languages can be classified into multiple paradigms. Common programming paradigms are:
+
+* Imperative which allows side effects (is a programming paradigm that uses statements that change a program's state)
+   * Object-oriented which groups code together with the state the code modifies
+   * Procedural which groups code into functions
+* Declarative which does not state the order in which operations execute
+   * Functional which disallows side effects
+   * Logic which has a particular style of execution model coupled to a particular style of syntax and grammar
+* Symbolic programming which has a particular style of syntax and grammar
+
+
+Links:
+
+1. [Programming_paradigms 1](https://en.wikipedia.org/wiki/Programming_paradigm)
+2. [Programming paradigms 2](https://www.mindmeister.com/36752844/programming-paradigms)
 
 - Abstract class vs interface
 
