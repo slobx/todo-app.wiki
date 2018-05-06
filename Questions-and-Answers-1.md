@@ -1,5 +1,6 @@
 # General Programming
-- Opisati standardnu arhitekturu racunara.
+
+# - Opisati standardnu arhitekturu racunara.
 
 **_Computer architecture is a specification detailing how a set of software and hardware technology standards interact to form a computer system or platform. In short, computer architecture refers to how a computer system is designed and what technologies it is compatible with. The main components in a typical computer system are the processor, memory, input/output devices, and the communication channels that connect them._**
 
