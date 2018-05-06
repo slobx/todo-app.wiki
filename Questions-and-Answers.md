@@ -239,7 +239,7 @@ Interpreter is a program that directly executes instructions written in a progra
 
 # - SOLID
 
-_**S - Single Responsibility Principle. A class should have one, and only one, reason to change, meaning that a class should have only one job **_
+_**S - Single Responsibility Principle. A class should have one, and only one, reason to change, meaning that a class should have only one job**_
 
 _**O - Open-Closed Principle. Objects or entities should be open for extension, but closed for modification.**_
 
