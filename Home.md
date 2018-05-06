@@ -281,9 +281,17 @@ A pure virtual method is a virtual method that mandates a derived class to imple
 https://www.geeksforgeeks.org/static-methods-vs-instance-methods-java/ https://stackoverflow.com/questions/11993077/difference-between-static-methods-and-instance-methods
 
 - Method overload vs override
-_**Overloading is when several different methods in one class have the same name but different input parameters. Overriding is when two methods have the same name and the same number of parameters is only one in the base class, and the other in the class that inherits, which allows this class that inherits that method to give specific behavior. Overloading is resolved in the compile-time. The compiler will know based on the parameters which method to invite. Overriding is resolved in run-time; only the execution method will invoke the right method depending on the instance being created (depending on whether the instance of the base class or inheritance class is created).**_
 
-https://www.programcreek.com/2009/02/overriding-and-overloading-in-java-with-examples/ https://beginnersbook.com/2014/01/difference-between-method-overloading-and-overriding-in-java/
+_**Overloading occurs when two or more methods in one class have the same method name but different parameters.**_
+
+_**Overriding means having two methods with the same method name and parameters. One of the methods is in the parent class and the other is in the child class. Overriding allows a child class to provide a specific implementation of a method that is already provided its parent class.**_
+
+_**Overloaded method will be used at compile time, reference type determines which overloaded method will be used at compile time.Overloading happens at compile-time while Overriding happens at runtime: The binding of overloaded method call to its definition has happens at compile-time however binding of overridden method call to its definition happens at runtime.**_
+
+Links:
+ 
+[Overriding and overloading in java](https://www.programcreek.com/2009/02/overriding-and-overloading-in-java-with-examples/)
+[Difference between method overloading and overriding](https://beginnersbook.com/2014/01/difference-between-method-overloading-and-overriding-in-java/)
 
 - Design patterns (singleton, factory, decorator)
 
