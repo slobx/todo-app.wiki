@@ -296,7 +296,7 @@ https://www.tutorialspoint.com/design_pattern/decorator_pattern.htm
 
 - Sta je to `unit testing`?
 
-_**Unit testing is a software development process in which the smallest testable parts of an application, called units, are individually and independently scrutinized for proper operation. Unit testing can be done manually but is often automated.**_
+_**Unit testing is a software development process in which the smallest testable parts of an application, called units, are individually and independently scrutinized for proper operation. Unit testing can be done manually but is often automated. Unit testing is a software testing method by which individual units of source code, sets of one or more computer program modules together with associated control data, usage procedures, and operating procedures, are tested to determine whether they are fit for use**_
 _**Unit testing is a component of test-driven development (TDD), a pragmatic methodology that takes a meticulous approach to building a product by means of continual testing and revision.**_
 
 ![](https://www.tutorialspoint.com/software_testing_dictionary/images/unit_testing.jpg)
@@ -306,8 +306,14 @@ Links:
 2. [Unit-testing 2](https://www.tutorialspoint.com/software_testing_dictionary/unit_testing.htm)
 
 - Sta je to Continuous Integration / Continuous Delivery? Kako se `unit testing` uklapa u CI/CD?
-https://www.atlassian.com/continuous-delivery/ci-vs-ci-vs-cd 
-https://www.plutora.com/blog/unit-testing-enterprise-environment
+
+_**Continuous integration - Developers practicing continuous integration merge their changes back to the main branch as often as possible. The developer's changes are validated by creating a build and running automated tests against the build. By doing so, you avoid the integration hell that usually happens when people wait for release day to merge their changes into the release branch. Continuous integration puts a great emphasis on testing automation to check that the application is not broken whenever new commits are integrated into the main branch.**_
+_**Continuous delivery is an extension of continuous integration to make sure that you can release new changes to your customers quickly in a sustainable way. This means that on top of having automated your testing, you also have automated your release process and you can deploy your application at any point of time by clicking on a button.**_
+_**Ideally in a CI/CD environment, the developer will receive a change request, make the requested changes to the code, and immediately run the associated unit tests for the impacted modules and classes. These unit tests should be easily accessible and searchable in a test script library and should be short and fast to run.**_
+
+Links:
+1. [Ci-vs-Ci-vs-Cd](https://www.atlassian.com/continuous-delivery/ci-vs-ci-vs-cd)
+2. [Unit-testing enterprise environment](https://www.plutora.com/blog/unit-testing-enterprise-environment)
 
 - https://www.d.umn.edu/~gshute/softeng/principles.html
 - https://en.wikipedia.org/wiki/Scrum_(software_development)
