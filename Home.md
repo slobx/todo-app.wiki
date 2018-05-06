@@ -253,13 +253,13 @@ _**https://www.techopedia.com/definition/20262/keep-it-simple-stupid-principle-k
 
 _**Programming paradigms are a way to classify programming languages based on their features. Languages can be classified into multiple paradigms. Common programming paradigms are:**_
 
-_**Imperative which allows side effects (is a programming paradigm that uses statements that change a program's state). Imperative paradigm have two main features: they state the order in which operations occur, with constructs that explicitly control that order, and they allow side effects, in which state can be modified at one point in time, within one unit of code, and then later read at a different point in time inside a different unit of code.**_
-   _**Object-oriented which groups code together with the state the code modifies. In object-oriented programming, code is organized into objects that contain state that is only modified by the code that is part of the object.**_
-   _**Procedural which groups code into functions**_
-_**Declarative which does not state the order in which operations execute. Declarative paradigm do not state the order in which to execute operations. Instead, they supply a number of operations that are available in the system, along with the conditions under which each is allowed to execute.**_
-   _**Functional which disallows side effects**_
-   _**Logic which has a particular style of execution model coupled to a particular style of syntax and grammar**_
-_**Symbolic programming which has a particular style of syntax and grammar**_
+* _**Imperative which allows side effects (is a programming paradigm that uses statements that change a program's state). Imperative paradigm have two main features: they state the order in which operations occur, with constructs that explicitly control that order, and they allow side effects, in which state can be modified at one point in time, within one unit of code, and then later read at a different point in time inside a different unit of code.**_
+   *    _**Object-oriented which groups code together with the state the code modifies. In object-oriented programming, code is organized into objects that contain state that is only modified by the code that is part of the object.**_
+   *    _**Procedural which groups code into functions**_
+* _**Declarative which does not state the order in which operations execute. Declarative paradigm do not state the order in which to execute operations. Instead, they supply a number of operations that are available in the system, along with the conditions under which each is allowed to execute.**_
+   *    _**Functional which disallows side effects**_
+   *    _**Logic which has a particular style of execution model coupled to a particular style of syntax and grammar**_
+* _**Symbolic programming which has a particular style of syntax and grammar**_
 
 Links:
 
