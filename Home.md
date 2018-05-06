@@ -287,12 +287,33 @@ https://www.programcreek.com/2009/02/overriding-and-overloading-in-java-with-exa
 
 - Design patterns (singleton, factory, decorator)
 
-https://en.wikipedia.org/wiki/Singleton_pattern 
-https://www.tutorialspoint.com/design_pattern/singleton_pattern.htm
-https://en.wikipedia.org/wiki/Factory_method_pattern 
-https://www.tutorialspoint.com/design_pattern/factory_pattern.htm
-https://en.wikipedia.org/wiki/Decorator_pattern 
-https://www.tutorialspoint.com/design_pattern/decorator_pattern.htm
+_**Singleton pattern**_
+
+_**Singleton pattern is a software design pattern that restricts the instantiation of a class to one object. An implementation of the singleton pattern must ensure that only one instance of the singleton class ever exists and**_
+_**provide global access to that instance. The singleton design pattern describes how to solve problems like how to hide the constructor of the class or define a public static operation (getInstance()) that returns the sole instance of the class. State objects are often singletons**_
+
+![](https://www.tutorialspoint.com/design_pattern/images/singleton_pattern_uml_diagram.jpg)
+
+_**Factory pattern**_
+
+_**Factory method pattern is a creational pattern that uses factory methods to deal with the problem of creating objects without having to specify the exact class of the object that will be created. This is done by creating objects by calling a factory method—either specified in an interface and implemented by child classes, or implemented in a base class and optionally overridden by derived classes—rather than by calling a constructor. The Factory Method design pattern solves problems like, how can an object be created so that subclasses can redefine which class to instantiate and how can a class defer instantiation to subclasses.**_
+
+![](https://www.tutorialspoint.com/design_pattern/images/factory_pattern_uml_diagram.jpg)
+
+_**Decorator pattern**_
+
+_**Decorator pattern is a design pattern that allows behavior to be added to an individual object, either statically or dynamically, without affecting the behavior of other objects from the same class. The decorator pattern can be used to extend (decorate) the functionality of a certain object statically. This is achieved by designing a new Decorator class that wraps the original class. This pattern is designed so that multiple decorators can be stacked on top of each other, each time adding a new functionality to the overridden method(s). The decorator pattern is often useful for adhering to the Single Responsibility Principle, as it allows functionality to be divided between classes.**_
+
+![](https://www.tutorialspoint.com/design_pattern/images/decorator_pattern_uml_diagram.jpg)
+
+Links:
+
+1. [Singleton pattern 1](https://en.wikipedia.org/wiki/Singleton_pattern)
+2. [Singleton pattern 2](https://www.tutorialspoint.com/design_pattern/singleton_pattern.htm)
+3. [Factory pattern 1](https://en.wikipedia.org/wiki/Factory_method_pattern)
+4. [Factory pattern 2](https://www.tutorialspoint.com/design_pattern/factory_pattern.htm)
+5. [Decorator pattern 1](https://en.wikipedia.org/wiki/Decorator_pattern)
+6. [Decorator pattern 2](https://www.tutorialspoint.com/design_pattern/decorator_pattern.htm)
 
 - Sta je to `unit testing`?
 
@@ -308,7 +329,9 @@ Links:
 - Sta je to Continuous Integration / Continuous Delivery? Kako se `unit testing` uklapa u CI/CD?
 
 _**Continuous integration - Developers practicing continuous integration merge their changes back to the main branch as often as possible. The developer's changes are validated by creating a build and running automated tests against the build. By doing so, you avoid the integration hell that usually happens when people wait for release day to merge their changes into the release branch. Continuous integration puts a great emphasis on testing automation to check that the application is not broken whenever new commits are integrated into the main branch.**_
+
 _**Continuous delivery is an extension of continuous integration to make sure that you can release new changes to your customers quickly in a sustainable way. This means that on top of having automated your testing, you also have automated your release process and you can deploy your application at any point of time by clicking on a button.**_
+
 _**Ideally in a CI/CD environment, the developer will receive a change request, make the requested changes to the code, and immediately run the associated unit tests for the impacted modules and classes. These unit tests should be easily accessible and searchable in a test script library and should be short and fast to run.**_
 
 Links:
