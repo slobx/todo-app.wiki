@@ -14,7 +14,7 @@ _**Memory is a passive component that simply stores information until it is requ
 
 **_The communication channels that tie the system together can either be simple links that connect two devices or more complex switches that interconnect several components and allow any two of them to communicate at a given point in time. When a switch is configured to allow two devices to exchange information, all other devices that rely on the switch are blocked, i.e. they must wait until the switch can be reconfigured._**
 
-- Navesti tipove memorija koje su u upotrebi pri radu racunara.
+# - Navesti tipove memorija koje su u upotrebi pri radu racunara.
 
 _**Memory can be either volatile and non-volatile memory.**_
 _**Volatile memory has several uses including as main memory. In addition to usually being faster than forms of mass storage such as a hard disk drive, volatility can protect sensitive information as it becomes unavailable on power-down. Most of the general-purpose random-access memory (RAM) is volatile**_
@@ -26,7 +26,7 @@ Non-volatile data storage can be categorized into electrically addressed systems
 
 
 
-- Opisati ciklus izvrsavanja instrukcija u procesoru.
+# - Opisati ciklus izvrsavanja instrukcija u procesoru.
 
 _**Each computer's CPU can have different cycles based on different instruction sets, but will be similar to the following cycle:**_
 
@@ -42,7 +42,7 @@ _**The cycle is then repeated.**_
 
 ![N/A](https://4.bp.blogspot.com/-jCBcenQK4mk/VyG3YpDMoeI/AAAAAAAAAW0/wXLHBDoHcyQIxu9WoQpMf1DpxWDIaAESACLcB/s1600/PKURoUB.png)
 
-- Sta se desava kada se na kucistu racunara pritisne "power" dugme?
+# - Sta se desava kada se na kucistu racunara pritisne "power" dugme?
 
 _**When you first power up a PC, the machine goes through several  internal processes before it's ready for you to use. This is called the  boot process, or booting the PC. Boot is short for bootstrap, a  reference to the old adage, "Pull yourself up by the bootstraps," which  means to start something from the very beginning. The boot process is  controlled by the PC's basic input-output system (BIOS).**_
 _**The BIOS is software stored on a flash memory chip. In a PC, the BIOS is  embedded on the motherboard. Occasionally, a PC manufacturer will  release an update for the BIOS, and you can carefully follow  instructions to "flash the BIOS" with the updated software.**_
@@ -57,7 +57,7 @@ _**The  BIOS confirms there's a bootstrap loader, or boot loader, in that first 
 _**Once the boot loader is in memory,  the BIOS hands over its work to the boot loader, which in turn begins  loading the operating system into memory.**_
 _**When the boot loader  finishes its task, it turns control of the PC over to the operating  system. Then, the OS is ready for user interaction.**_
 
-- Sta se desava kada se pritisne tipka na tastaturi?
+# - Sta se desava kada se pritisne tipka na tastaturi?
 
 **_The keyboard has its own processor and circuitry, a majority of which forms an important component called key matrix. The key matrix is a collection of circuits under the keyboard, which is broken at a specific point under every key, which results in making the circuit incomplete. When you press any particular key, it completes this circuit, thus, enabling the processor to determine the location of the key that was pressed.
 The key matrix has a corresponding chart or character map that is stored in the read-only memory (ROM) of the computer. When you press a key, a switch is pressed, which completes the circuit and allows a tiny amount of current to flow.The processor looks up the position of the circuit that was closed, or completed, with the character map, and determines which key was pressed.
@@ -66,7 +66,7 @@ A microprocessor analyzes the position of the keys pressed and sends this inform
 ![](https://cdn4.explainthatstuff.com/how-computer-keyboard-works.gif)
 
 
-- Sta je to `virtuelna memorija`?
+# - Sta je to `virtuelna memorija`?
 
 **_Because your computer has a finite amount of RAM, it is possible to run out of memory when too many programs are running at one time. This is where virtual memory comes in. Virtual memory increases the available memory your computer has by enlarging the "address space," or places in memory where data can be stored. It does this by using hard disk space for additional memory allocation. However, since the hard drive is much slower than the RAM, data stored in virtual memory must be mapped back to real memory in order to be used._**
 
@@ -75,14 +75,15 @@ A microprocessor analyzes the position of the keys pressed and sends this inform
 ![virtual memory](http://www.teach-ict.com/2016/images/diagrams/memory_virtualmemory.png)
 
 
-- Opisati razliku izmedju **process**-a i **thread**-a.
+# - Opisati razliku izmedju **process**-a i **thread**-a.
 
 **_A process is an instance of a program that is being executed. It contains the program code and its current activity. A program is a collection of instructions; a process is the actual execution of those instructions. A thread is a component of a process.The threads are made of and exist within a process; every process has at least one. Multiple threads can also exist in a process and share resources such as memory, which helps in efficient communication between threads,  while each process has its own memory space._**
 
 ![process vs thread](http://www.differencebetween.info/sites/default/files/images/4/thread.jpg)
 
 
-- Koja je razlika izmedju **multiprocessing**-a i **multithreading**-a?
+# - Koja je razlika izmedju **multiprocessing**-a i **multithreading**-a?
+
 _**Multiprocessing and Multithreading both adds performance to the system. Multiprocessing is adding more number of or CPUs/processors to the system which increases the computing speed of the system. Multithreading is allowing a process to create more threads which increase the responsiveness of the system. I have figured some more differences between multiprocessing and multithreading which I have discussed with the help of comparison chart shown below.**_
 
 ![image](https://preview.ibb.co/b8L3on/1.png)
@@ -110,7 +111,7 @@ _**Creating a thread is economical as it shares the code and data of the process
 
 ![image](https://image.ibb.co/hGidM7/1.png)
 
-- Sta je to **spooling**?
+# - Sta je to **spooling**?
 
 _**Spooling is a process in which data is temporarily held to be used and executed by a device, program or the system. Data is sent to and stored in memory or other volatile storage until the program or computer requests it for execution.**_
 
@@ -120,7 +121,7 @@ _**Spooling works like a typical request queue or spool where data, instructions
 
 _**The most common implementation of spooling can be found in typical input/output devices such as the keyboard, mouse and printer. For example, in printer spooling, the documents/files that are sent to the printer are first stored in the memory or printer spooler. Once the printer is ready, it fetches the data from that spool and prints it.**_
 
-- Opisati razliku izmedju **TCP/IP** i **UDP** protokola.
+# - Opisati razliku izmedju **TCP/IP** i **UDP** protokola.
 
 **_Both TCP and UDP are protocols used for sending bits of data — known as packets — over the Internet. They both build on top of the Internet protocol._**
 **_TCP stands for Transmission Control Protocol. It is a connection oriented and reliable protocol. Packets sent with TCP are tracked so no data is lost or corrupted in transit.TCP guarantees the recipient will receive the packets in order by numbering them. The recipient sends messages back to the sender saying it received the messages. If the sender does not get a correct response, it will resend the packets to ensure the recipient received them. Packets are also checked for errors. _**
@@ -129,7 +130,7 @@ _**The most common implementation of spooling can be found in typical input/outp
 ![tcp vs udp](https://microchip.wdfiles.com/local--files/tcpip:tcp-vs-udp/TCP_vs_UDP.JPG)
 
 
-- Koja je razlika izmedju **IP4** i **IP6** protokola?
+# - Koja je razlika izmedju **IP4** i **IP6** protokola?
 
 **_IPv4 stands for Internet Protocol version 4. IPv6 is the sixth revision to the Internet Protocol and the successor to IPv4. It functions similarly to IPv4 in that it provides the unique, numerical IP addresses necessary for Internet-enabled devices to communicate. However, it does sport one major difference: it utilizes 128-bit addresses.
 IPv4 uses 32 bits for its Internet addresses. That means it can support 2^32 IP addresses in total — around 4.29 billion. That may seem like a lot, but all 4.29 billion IP addresses have now been assigned to various institutions, leading to the crisis we face today. IPv6 utilizes 128-bit Internet addresses. Therefore, it can support 2^128 Internet addresse.So there are more than enough IPv6 addresses to keep the Internet operational for a very, very long time._**
@@ -137,7 +138,7 @@ IPv4 uses 32 bits for its Internet addresses. That means it can support 2^32 IP 
 ![ip4 vs ip6](https://www.juniper.net/assets/img/misc/ipv4-vs-ipv6.png)
 
 
-- Sta je to **DNS**?
+# - Sta je to **DNS**?
 
 _**Domain Name Servers (DNS) are the Internet's equivalent of a phone book. They maintain a directory of domain names and translate them to Internet Protocol (IP) addresses.**_
 
@@ -149,8 +150,9 @@ _**When you type in a web address, e.g., www.jimsbikes.com, your Internet Servic
 
 _**After you register a new domain name or when you update the DNS servers on your domain name, it usually takes about 12-36 hours for the domain name servers world-wide to be updated and able to access the information. This 36-hour period is referred to as propagation.**_
 
-- Sta se desava kada se u _Web browser_-u u _address bar_ unese https://www.google.rs/search?q=example i pritisne `ENTER`?
-- Sta je to **ephemeral port**?
+# - Sta se desava kada se u _Web browser_-u u _address bar_ unese https://www.google.rs/search?q=example i pritisne `ENTER`?
+
+# - Sta je to **ephemeral port**?
 
 _**An ephemeral port is a short-lived transport protocol port for Internet Protocol (IP) communications. Ephemeral ports are allocated automatically from a predefined range by the IP stack software. An ephemeral port is typically used by the Transmission Control Protocol (TCP), User Datagram Protocol (UDP), or the Stream Control Transmission Protocol (SCTP) as the port assignment for the client end of a client–server communication to a well-known port on a server.**_
 
@@ -158,7 +160,7 @@ _**On servers, ephemeral ports may also be used as the port assignment on the se
 
 _**The allocations are temporary and only valid for the duration of the communication session. After completion (or timeout) of the communication session, the ports become available for reuse.[note 1] Since the ports are used on a per request basis they are also called dynamic ports.**_
 
-- Sta je to **HTTPS**?
+# - Sta je to **HTTPS**?
 
 **_Hyper Text Transfer Protocol Secure (HTTPS) is the secure version of HTTP, the protocol over which data is sent between your browser and the website that you are connected to. The 'S' at the end of HTTPS stands for 'Secure'. It means all communications between your browser and the website are encrypted. HTTPS is often used to protect highly confidential online transactions like online banking and online shopping order forms._**
 
@@ -180,7 +182,7 @@ Because encrypting and decrypting with private and public key takes a lot of pro
 **_5.	Server and Browser now encrypt all transmitted data with the session key_**
 
 
-- Sta je to "kriptografija"?
+# - Sta je to "kriptografija"?
 
 **_Cryptography (from Greek kryptós - "hidden, secret" and graphein - "to write") is the practice and study of techniques for secure communication in the presence of third parties called adversaries. More generally, cryptography is about constructing and analyzing protocols that prevent third parties or the public from reading private messages. Applications of cryptography include electronic commerce, chip-based payment cards, digital currencies, computer passwords, and military communications._**
 
@@ -205,14 +207,16 @@ Because encrypting and decrypting with private and public key takes a lot of pro
 ![hash function](http://freecontent.manning.com/wp-content/uploads/Rosenbaum_CHaB_02.png)
 
 
-- Navesti osnovne elemente web security-ja.
-- Koji su glavni problemi _networking_-a?
-- Sta je to **Garbage Collector**?
+# - Navesti osnovne elemente web security-ja.
+
+# - Koji su glavni problemi _networking_-a?
+
+# - Sta je to **Garbage Collector**?
 
 **_Garbage collection is an automatic memory management feature in many modern programming languages. In older programming languages,  allocating and freeing memory is done manually by the programmer. Because this process is manually controlled, human error can introduce bugs in the code. Programs with an automatic garbage collector (GC) try to eliminate these bugs by automatically detecting when a piece of data is no longer needed. A GC has two goals: any unused memory should be freed, and no memory should be freed unless the program will not use it anymore._**
 
 
-- Koja je razlika izmedju "Pass by Value" i "Pass by Reference"?
+# - Koja je razlika izmedju "Pass by Value" i "Pass by Reference"?
 
 _**Passing by value means that the value of the function parameter is copied into another location of your memory, and when accessing or modifying the variable within your function, only the copy is accessed/modified and the original value is left untouched. The value in the memory is copied to another location to be used within the function**_
 
@@ -225,7 +229,7 @@ Links:
 1. [Passing by value vs by reference](http://www.mathwarehouse.com/programming/passing-by-value-vs-by-reference-visual-explanation.php)
 2. [JS-passing-by-value-vs-reference](https://codeburst.io/javascript-passing-by-value-vs-reference-explained-in-plain-english-8d00fd06a47c)
 
-- Koja je razlika izmedju interpretera i kompajlera?
+# - Koja je razlika izmedju interpretera i kompajlera?
 
 **_A compiler is a software program that transforms high-level source code that is written by a developer in a high-level programming language into a low level object code (binary code) in machine language, which can be understood by the processor.
 Interpreter is a program that directly executes instructions written in a programming language._**
@@ -233,7 +237,7 @@ Interpreter is a program that directly executes instructions written in a progra
 ![interpreter vs compiler](http://2.bp.blogspot.com/-52z40WcvZIg/T_fkh_8tREI/AAAAAAAAAF0/gL8ftE8FrP8/s1600/interpreter.gif)
 
 
-- SOLID
+# - SOLID
 
 _**S - Single Responsibility Principle. A class should have one, and only one, reason to change, meaning that a class should have only one job **_
 
@@ -251,7 +255,7 @@ Links:
 2. [S-o-l-i-d the first five letters](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design)
 3. [Solid class design](https://www.tomdalling.com/blog/software-design/solid-class-design-the-liskov-substitution-principle/)
 
-- DRY
+# - DRY
 
 _**Don't repeat yourself (DRY) is a principle of software development aimed at reducing repetition of software patterns. Every line of code that goes into an application must be maintained, and is a potential source of future bugs. Duplication needlessly bloats the codebase, resulting in more opportunities for bugs and adding accidental complexity to the system. DRY is achieved by introducing software patterns and abstraction into an application.**_
 
@@ -260,7 +264,7 @@ Links:
 1. [DRY 1](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) 
 2. [DRY 2](http://programmer.97things.oreilly.com/wiki/index.php/Don't_Repeat_Yourself)
 
-- KISS
+# - KISS
 
 _**The "keep it simple stupid" (KISS) principle is a design rule that states that systems perform best when they have simple designs rather than complex ones. Applications that have too complicated designs eventually become difficult to maintain, expand and upgrade.**_
 
@@ -268,7 +272,7 @@ Links:
 
 1. [KISS](https://www.techopedia.com/definition/20262/keep-it-simple-stupid-principle-kiss-principle)
 
-- Programske paradigme (procedularno programiranje, objektno orjentisano programiranje, funkcionalno programiranje, deklerativno programiranje)
+# - Programske paradigme (procedularno programiranje, objektno orjentisano programiranje, funkcionalno programiranje, deklerativno programiranje)
 
 _**Programming paradigms are a way to classify programming languages based on their features. Languages can be classified into multiple paradigms. Common programming paradigms are:**_
 
@@ -285,28 +289,28 @@ Links:
 1. [Programming paradigms 1](https://en.wikipedia.org/wiki/Programming_paradigm)
 2. [Programming paradigms 2](https://www.mindmeister.com/36752844/programming-paradigms)
 
-- Abstract class vs interface
+# - Abstract class vs interface
 
 **_When we create an interface, we are basically creating a set of methods without any implementation that must be overridden by the implemented classes. The advantage is that it provides a way for a class to be a part of two classes: one from inheritance hierarchy and one from the interface._**
 
 **_When we create an abstract class, we are creating a base class that might have one or more completed methods but at least one or more methods are left uncompleted and declared abstract. If all the methods of an abstract class are uncompleted then it is same as an interface. The purpose of an abstract class is to provide a base class definition for how a set of derived classes will work and then allow the programmers to fill the implementation in the derived classes._**
 
 
-- Virtual method
+# - Virtual method
 
 **_A virtual method is a declared class method that allows overriding by a method with the same derived class signature. Virtual methods are tools used to implement the polymorphism feature of an object-oriented language. A virtual method is used to override specified base class implementation when a runtime object is of the derived type. Thus, virtual methods facilitate the consistent functionality of a related object set.
 An example of a virtual method implementation is classes Manager and Clerk, derived from the base class Employee with a CalculateSalary virtual method, which may be overridden in derived classes with the necessary logic for the appropriate type. A list of Employee type objects may be called at runtime to calculate a salary - without knowing the specific implementation type.
 A pure virtual method is a virtual method that mandates a derived class to implement a method and does not allow instantiation of the base class, or abstract class._**
 
 
-- Static method vs instance method
+# - Static method vs instance method
 
 _**Instance method are methods which require an object of its class to be created before it can be called. Static methods are the methods in Java that can be called without creating an object of class. Static method is declared with static keyword. Instance method is not with static keyword. Static method means which will exist as a single copy for a class. But instance methods exist as multiple copies depending on the number of instances created for that class. Instance method can be overridden since they are resolved using dynamic binding at run time. Static methods can not be overridden. But can be overloaded since they are resolved using static binding by compiler at compile time.**_
 
 1. [Static methods vs Instance methods](https://www.geeksforgeeks.org/static-methods-vs-instance-methods-java/)
 2. [Difference between static methods and instance methods](https://stackoverflow.com/questions/11993077/difference-between-static-methods-and-instance-methods)
 
-- Method overload vs override
+# - Method overload vs override
 
 _**Overloading occurs when two or more methods in one class have the same method name but different parameters.**_
 
@@ -319,7 +323,7 @@ Links:
 1. [Overriding and overloading in java](https://www.programcreek.com/2009/02/overriding-and-overloading-in-java-with-examples/)
 2. [Difference between method overloading and overriding](https://beginnersbook.com/2014/01/difference-between-method-overloading-and-overriding-in-java/)
 
-- Design patterns (singleton, factory, decorator)
+# - Design patterns (singleton, factory, decorator)
 
 _**Singleton pattern**_
 
@@ -349,7 +353,7 @@ Links:
 5. [Decorator pattern 1](https://en.wikipedia.org/wiki/Decorator_pattern)
 6. [Decorator pattern 2](https://www.tutorialspoint.com/design_pattern/decorator_pattern.htm)
 
-- Sta je to `unit testing`?
+# - Sta je to `unit testing`?
 
 _**Unit testing is a software development process in which the smallest testable parts of an application, called units, are individually and independently scrutinized for proper operation. Unit testing can be done manually but is often automated. Unit testing is a software testing method by which individual units of source code, sets of one or more computer program modules together with associated control data, usage procedures, and operating procedures, are tested to determine whether they are fit for use**_
 _**Unit testing is a component of test-driven development (TDD), a pragmatic methodology that takes a meticulous approach to building a product by means of continual testing and revision.**_
@@ -360,7 +364,7 @@ Links:
 1. [Unit-testing](https://searchsoftwarequality.techtarget.com/definition/unit-testing) 
 2. [Unit-testing 2](https://www.tutorialspoint.com/software_testing_dictionary/unit_testing.htm)
 
-- Sta je to Continuous Integration / Continuous Delivery? Kako se `unit testing` uklapa u CI/CD?
+# - Sta je to Continuous Integration / Continuous Delivery? Kako se `unit testing` uklapa u CI/CD?
 
 _**Continuous integration - Developers practicing continuous integration merge their changes back to the main branch as often as possible. The developer's changes are validated by creating a build and running automated tests against the build. By doing so, you avoid the integration hell that usually happens when people wait for release day to merge their changes into the release branch. Continuous integration puts a great emphasis on testing automation to check that the application is not broken whenever new commits are integrated into the main branch.**_
 
