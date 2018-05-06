@@ -278,7 +278,10 @@ A pure virtual method is a virtual method that mandates a derived class to imple
 
 - Static method vs instance method
 
-https://www.geeksforgeeks.org/static-methods-vs-instance-methods-java/ https://stackoverflow.com/questions/11993077/difference-between-static-methods-and-instance-methods
+_**Instance method are methods which require an object of its class to be created before it can be called. Static methods are the methods in Java that can be called without creating an object of class. Static method is declared with static keyword. Instance method is not with static keyword. Static method means which will exist as a single copy for a class. But instance methods exist as multiple copies depending on the number of instances created for that class. Instance method can be overridden since they are resolved using dynamic binding at run time. Static methods can not be overridden. But can be overloaded since they are resolved using static binding by compiler at compile time.**_
+
+1. [Static methods vs Instance methods](https://www.geeksforgeeks.org/static-methods-vs-instance-methods-java/)
+2. [Difference between static methods and instance methods](https://stackoverflow.com/questions/11993077/difference-between-static-methods-and-instance-methods)
 
 - Method overload vs override
 
@@ -290,8 +293,8 @@ _**Overloaded method will be used at compile time, reference type determines whi
 
 Links:
  
-[Overriding and overloading in java](https://www.programcreek.com/2009/02/overriding-and-overloading-in-java-with-examples/)
-[Difference between method overloading and overriding](https://beginnersbook.com/2014/01/difference-between-method-overloading-and-overriding-in-java/)
+1. [Overriding and overloading in java](https://www.programcreek.com/2009/02/overriding-and-overloading-in-java-with-examples/)
+2. [Difference between method overloading and overriding](https://beginnersbook.com/2014/01/difference-between-method-overloading-and-overriding-in-java/)
 
 - Design patterns (singleton, factory, decorator)
 
